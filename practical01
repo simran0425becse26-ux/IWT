@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Client Server Architecture</title>
+</head>
+<body>
+
+    <h1>Client-Server Architecture</h1>
+
+    <h3>Client</h3>
+    <p>Client sends a request to the server.</p>
+
+    <button onclick="sendRequest()">Send Request</button>
+
+    <h3>Server Response</h3>
+    <p id="response">Waiting for request...</p>
+
+    <script>
+        function sendRequest() {
+            document.getElementById("response").innerHTML =
+            "Hello! Request received successfully from the server.";
+        }
+    </script>
+
+</body>
+</html>
+
