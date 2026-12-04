@@ -1,0 +1,7 @@
+1.	Create an account on https://github.com. 
+2.	Click New repository , select Public and click Create repository. 
+3.	Click 'uploading an existing file', drop the html file and the images folder, then click Commit changes. 
+4.	Go to Settings - Pages. Under Build and deployment select Source: Deploy from a branch, Branch: main, Folder: / (root) and click Save. 
+5.	The website link appears at the top: https://username.github.io/my-website/ 
+6.	Open the link in the browser to check the deployed site. 
+
