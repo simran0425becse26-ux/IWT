@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSE Department</title>
+</head>
+<body>
+  <header>
+   <center><b><u><h1>Department of Computer Science and Engineering</u></b></h1>
+    <p>Learning, innovation and research</p></center>
+  </header>
+  <nav aria-label="Main navigation">
+    <a href="#about">About</a> |
+    <a href="#programs">Programs</a> |
+    <a href="#contact">Contact</a>
+  </nav>
+  <main>
+    <section id="about">
+      <h2>About the Department</h2>
+      <article>
+        <h3>Our Mission</h3>
+        <p>To develop problem-solving, computing and professional skills.</p>
+      </article>
+    </section>
+    <section id="programs">
+      <h2>Programs</h2>
+      <p>Undergraduate study includes programming, systems and web technologies.</p>
+    </section>
+    <aside>
+      <h2>Notice</h2>
+      <p>Check the student portal for current announcements.</p>
+    </aside>
+  </main>
+  <footer id="contact">
+    <p>Contact: cse@example.edu</p>
+    <p>&copy; 2026 CSE Department</p>
+  </footer>
+</body>
+</html>
+
