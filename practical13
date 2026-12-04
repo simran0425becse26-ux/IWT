@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Cards</title>
+  <style>
+    * { 
+        box-sizing: border-box; 
+    }
+    body {
+ font-family: Arial, sans-serif; background: #f2f4f7; margin: 0; padding: 2rem;
+ }
+    .catalogue { 
+display: flex; flex-wrap: wrap; gap: 1.25rem; justify-content: center; 
+}
+    .card {
+      width: 260px;
+      min-height: 280px;
+      padding: 1.25rem;
+      margin: 0.25rem;
+      border: 1px solid #c7ced8;
+      border-radius: 12px;
+      background: white;
+      box-shadow: 0 3px 8px #00000012;
+    }
+    .card h2 { 
+margin-top: 0; 
+}
+    .price { 
+font-size: 1.25rem; font-weight: bold; color: #176b36;
+ }
+    .card button { 
+padding: .65rem 1rem; border: 0; border-radius: 6px; background: #17365d; color: white; 
+}
+  </style>
+</head>
+<body>
+  <h1>Featured Products</h1>
+  <main class="catalogue">
+    <article class="card">
+      <h2>Notebook</h2>
+<p>Hard-cover study notebook.</p>
+      <p class="price">₹120</p>
+<button type="button">View details</button>
+    </article>
+    <article class="card">
+      <h2>USB Drive</h2>
+<p>Portable storage for files.</p>
+      <p class="price">₹450</p>
+<button type="button">View details</button>
+    </article>
+    <article class="card">
+      <h2>Headphones</h2>
+<p>Comfortable everyday audio.</p>
+      <p class="price">₹899</p>
+<button type="button">View details</button>
+    </article>
+  </main>
+</body>
+</html>
