@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>College Website</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  background: navy;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+nav {
+  background: #333;
+  padding: 12px;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 15px;
+}
+
+nav a:hover {
+  color: yellow;
+}
+
+.container {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  padding: 30px;
+  gap: 20px;
+}
+
+.card {
+  background: #eee;
+  padding: 20px;
+  width: 250px;
+  text-align: center;
+  border-radius: 8px;
+}
+
+footer {
+  background: navy;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+@media(max-width: 600px) {
+  .container {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>ABC College</h1>
+<p>Welcome to Our College</p>
+</header>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#courses">Courses</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section id="home" class="container">
+<div class="card">
+<h2 id="courses">Courses</h2>
+<p>Explore different courses.</p>
+</div>
+
+<div class="card">
+<h2 id="about">About Us</h2>
+<p>Learn about our college.</p>
+</div>
+
+<div class="card">
+<h2 id="contact">Contact</h2>
+<p>Email: info@abccollege.com</p>
+</div>
+</section>
+
+<footer>
+<p>© 2026 ABC College</p>
+</footer>
+
+</body>
+</html>
+
+
