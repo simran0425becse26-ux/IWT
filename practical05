@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>College Tech Fest</title>
+</head>
+<body>
+  <header>
+    <center><h1><b><u>CollegeFest 2026</u></b></h1>
+    <p>Explore ideas. Build the future.</p></center>
+</header>
+  <main>
+    <section>
+      <h2>Event Highlights</h2>
+      <img src="https://www.borntobanger.in/_next/image?url=%2Fblog%2Fcollege-fest-meaning-types-complete-guide-india.webp&w=1920&q=75" alt="Students participating in a college technology event" width="480">
+      <p>Date: 20 October 2026 | Venue: Main Auditorium</p>
+    </section>
+    <section>
+      <h2>Event Audio</h2>
+      <audio controls>
+        <source src="welcome.mp3" type="audio/mpeg">
+        Your browser does not support audio playback.
+      </audio>
+    </section>
+    <section>
+      <h2>Event Promo Video</h2>
+      <video controls width="480" poster="event.jpg">
+        <source src="promo.mp4" type="video/mp4">
+        Your browser does not support video playback.
+      </video>
+    </section>
+  </main>
+  <footer><p>For details, contact events@example.edu</p></footer>
+</body>
+</html>
+
+
+
+
+
+
