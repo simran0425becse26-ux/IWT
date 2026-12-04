@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ABC College</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<h1>ABC College</h1>
+</header>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<main>
+<section id="home">
+<h2>Welcome to ABC College</h2>
+<img src="college.jpg" alt="ABC College campus">
+<p>Providing quality education and opportunities.</p>
+</section>
+
+<section id="about">
+<h2>About Us</h2>
+<p>Our college promotes learning and innovation.</p>
+</section>
+
+<section id="contact">
+<h2>Contact Us</h2>
+<p>Email: info@abccollege.com</p>
+</section>
+</main>
+
+<footer>
+<p>© 2026 ABC College</p>
+</footer>
+
+</body>
+</html>
+
