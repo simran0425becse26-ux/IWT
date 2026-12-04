@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Styling Methods</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    h2 {
+         color: #24527a; font-family: Georgia, serif; 
+        }
+    .internal-note { 
+        background: #fff3cd; padding: 10px; 
+    }
+  </style>
+</head>
+<body>
+  <center><b><u><h1 style="color: #8b1e3f;">Welcome to CSS</h1></u></b></center>
+  <h2>The Three ways to apply CSS</h2>
+  <p class="internal-note">This paragraph uses internal CSS.</p>
+  <p class="external-note">This paragraph uses external CSS.</p>
+</body>
+</html>
