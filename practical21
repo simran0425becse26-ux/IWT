@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>College Event</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+}
+
+header {
+  background: navy;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+}
+
+.card {
+  background: white;
+  width: 280px;
+  padding: 15px;
+  text-align: center;
+  border-radius: 10px;
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+button {
+  background: blue;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+}
+
+footer {
+  background: navy;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+@media(max-width: 600px) {
+  .card {
+    width: 100%;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>College Annual Fest 2026</h1>
+<p>Celebrate Talent and Creativity!</p>
+</header>
+
+<div class="container">
+
+<div class="card">
+<img src="https://picsum.photos/400/250?1"
+alt="College cultural event" loading="lazy">
+<h2>Cultural Fest</h2>
+<p>Enjoy music and dance performances.</p>
+<button>Explore</button>
+</div>
+
+<div class="card">
+<img src="https://picsum.photos/400/250?2"
+alt="College sports event" loading="lazy">
+<h2>Sports Event</h2>
+<p>Participate in exciting sports activities.</p>
+<button>Explore</button>
+</div>
+
+<div class="card">
+<img src="https://picsum.photos/400/250?3"
+alt="College technical event" loading="lazy">
+<h2>Tech Fest</h2>
+<p>Showcase your technical skills.</p>
+<button>Explore</button>
+</div>
+
+</div>
+
+<footer>
+<p>© 2026 College Annual Fest</p>
+</footer>
+
+</body>
+</html>
+
