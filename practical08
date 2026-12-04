@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore the Introduction to Web Technologies course, topics and learning outcomes.">
+  <meta name="keywords" content="HTML5, CSS3, web technologies, course">
+  <meta name="author" content="CSE Department">
+  <title>Introduction to Web Technologies | CSE</title>
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+</head>
+<body>
+  <header><h1>Introduction to Web Technologies</h1></header>
+  <nav aria-label="Course navigation">
+    <a href="#overview">Overview</a> |
+    <a href="#outcomes">Learning Outcomes</a>
+  </nav>
+  <main>
+    <section id="overview">
+      <h2>Course Overview</h2>
+      <p>This course introduces HTML, CSS and responsive webpage development.</p>
+    </section>
+    <section id="outcomes">
+      <h2>Learning Outcomes</h2>
+      <ul><li>Create structured webpages.</li><li>Style pages with CSS.</li><li>Build responsive layouts.</li></ul>
+    </section>
+  </main>
+  <footer><p>Computer Science and Engineering</p></footer>
+</body>
+</html>
