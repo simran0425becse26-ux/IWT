@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accessible Student Portal</title>
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header><h1>Accessible Student Portal</h1></header>
+  <nav aria-label="Primary navigation">
+    <a href="#courses">Courses</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <main id="main">
+    <section id="courses">
+      <h2>My Courses</h2>
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuw-9o-nuE1aIxPMoR2x7Ld-Ms85SRblUpGMtzg0mQ7CWyu9oo5XMvnCs&s=10" alt="Students walking along the university campus" width="320">
+      <p>Review your enrolled courses and academic information.</p>
+    </section>
+    <section>
+      <h2>Contact Student Services</h2>
+      <form>
+        <label for="student-email">University email</label>
+        <input id="student-email" name="email" type="email" autocomplete="email" required>
+        <button type="submit">Continue</button>
+      </form>
+    </section>
+  </main>
+  <footer id="contact">
+    <p>Student Services</p>
+</footer>
+</body>
+</html>
