@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Registration</title>
+</head>
+<body>
+  <h1>Student Registration Form</h1>
+  <form action="#" method="post">
+    <label for="name">Full name:</label>
+    <input type="text" id="name" name="name"><br><br>
+    <label for="password">Password:</label>
+    <input type="password" id="password" name="password"><br><br>
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email"><br><br>
+    <p>Year of study:</p>
+    <label><input type="radio" name="year" value="1"> First year</label>
+    <label><input type="radio" name="year" value="2"> Second year</label><br><br>
+    <p>Interests:</p>
+    <label><input type="checkbox" name="interest" value="coding"> Coding</label>
+    <label><input type="checkbox" name="interest" value="design"> Design</label><br><br>
+    <label for="course">Course:</label>
+    <select id="course" name="course">
+      <option value="">Select a course</option>
+      <option value="cse">Computer Science</option>
+      <option value="ece">Electronics</option>
+    </select><br><br>
+    <label for="comments">Additional information:</label><br>
+    <textarea id="comments" name="comments" rows="4" cols="35"></textarea><br><br>
+    <button type="submit">Register</button>
+    <button type="reset">Clear</button>
+  </form>
+</body>
+</html>
