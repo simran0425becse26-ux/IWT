@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Portal</title>
+  <style>
+    body { 
+    font-family: Arial, sans-serif; margin: 0; color: #222; 
+    }
+    header, footer { 
+    background: #17365d; color: white; padding: 1rem; 
+    }
+    nav { 
+    background: #e8eef6; padding: 1rem; display: flex; gap: 1rem; flex-wrap: wrap; 
+    }
+    main { 
+    max-width: 900px; margin: auto; padding: 1rem; 
+    }
+    .card { 
+    border: 1px solid #ccc; border-radius: 8px; padding: 1rem; margin: 1rem 0; 
+    }
+    button { 
+    padding: .6rem 1rem; cursor: pointer;
+     }
+    #feedback {
+     color: #176b36; 
+     }
+  </style>
+</head>
+<body>
+  <header><h1>Student Portal</h1>
+    <p>Access your academic information</p>
+</header>
+  <nav aria-label="Main navigation">
+    <a href="#dashboard">Dashboard</a>|
+    <a href="#request">Send a request</a>|
+    <a href="#help">Help</a>
+  </nav>
+  <main>
+    <section id="dashboard" class="card">
+      <h2>Dashboard</h2>
+      <p>Welcome to your student portal.</p>
+      <button type="button">View notice</button>
+      <p id="notice" aria-live="polite"></p>
+    </section>
+    <section id="request" class="card">
+      <h2>Feedback / Request</h2>
+      <form id="feedbackForm">
+        <label for="message">Your message:</label><br>
+        <textarea id="message" required rows="3"></textarea><br><br>
+        <button type="submit">Send</button>
+      </form>
+      <p id="feedback" aria-live="polite"></p>
+    </section>
+    <section id="help">
+        <h2>Help</h2>
+        <p>Email helpdesk@example.edu</p>
+    </section>
+  </main>
+  <footer>
+    <p>Student Services</p>
+</footer>
+</body>
+</html>
