@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive News Portal</title>
+  <style>
+    * { 
+        box-sizing: border-box; 
+    }
+    body { 
+        margin: 0; font-family: Arial, sans-serif; line-height: 1.6; 
+    }
+    header {
+         padding: 3vh 5vw; background: #17365d; color: white; 
+        }
+    header h1 {
+         font-size: clamp(1.6rem, 4vw, 3rem); margin: 0; 
+        }
+    .layout { 
+        display: grid; grid-template-columns: 2fr 1fr; gap: 2rem; padding: 2rem 5vw; 
+    }
+    article, aside { 
+        padding: 1rem; border: 1px solid #d5dbe3; border-radius: 8px; 
+    }
+    img { max-width: 100%; height: auto; }
+    @media (max-width: 768px) {
+      .layout { grid-template-columns: 1fr; padding: 1rem 4vw; }
+    }
+    @media (max-width: 480px) {
+      header { padding: 2vh 4vw; }
+      body { font-size: 0.95rem; }
+    }
+  </style>
+</head>
+<body>
+  <header><h1>Campus News</h1><p>News and updates from campus</p></header>
+  <main class="layout">
+    <article>
+      <h2>Innovation Week Announced</h2>
+      <p>The university will host workshops, project displays and student presentations.</p>
+      <p>Students can register through the student portal.</p>
+    </article>
+    <aside><h2>Latest Updates</h2><ul><li>Exam timetable</li><li>Club registrations</li><li>Library hours</li></ul></aside>
+  </main>
+</body>
+</html>
