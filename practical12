@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Selectors</title>
+  <style>
+    body { 
+        font-family: Arial, sans-serif; color: #333; 
+    }
+    p {
+     color: #345;    /* element selector */
+    }                   
+    .highlight { 
+        background: #fff1a8;   /*class selector*/
+     }   
+    #student-name { 
+        color: #8b1e3f;    /* ID selector */
+    }     
+    input[type="email"] { 
+        border: 2px solid #52796f; /* attribute selector */
+    } 
+    .profile p { 
+        font-style: italic;  /* combined selector */
+    }    
+    .profile { 
+        font-size: 18px; /* inherited font size */
+    }        
+    p { 
+        color: #345; 
+    }
+    .highlight { 
+        color: #176b36;   /* class rule beats element rule */
+     }       
+  </style>
+</head>
+<body>
+  <main class="profile">
+    <center><b><u><h1 id="student-name">Student Profile</h1></u></b></center>
+    <p class="highlight">Name: Simran</p>
+    <p>Department: Computer Science and Engineering</p>
+    <label for="email">Email:</label>
+    <input type="email" id="email" value="student@example.edu">
+  </main>
+</body>
+</html>
+
